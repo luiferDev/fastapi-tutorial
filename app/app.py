@@ -130,6 +130,8 @@ async def delete_post(
         return {"success": True, "message": "Post deleted successfully"}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+    
+#test
 
 # @app.get("/posts")
 # def get_all_posts(limit: int = None): # pyright: ignore[reportArgumentType]
